@@ -1,78 +1,58 @@
-# Guga-Nascimento
+# Gustavo Nascimento
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FFD700&height=110&section=header"/>
+**Analista desenvolvedor | Integração de sistemas, automação e IA aplicada**
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FFD700&size=35&center=true&vCenter=true&width=1000&lines=Bem+vindo(a)!;Desenvolvedor+Java+%7C+JavaScript)](https://git.io/typing-svg)
+Conecto ERPs, lojas virtuais e sistemas internos. Também desenvolvo aplicações sob medida e automatizo tarefas que hoje dependem de planilhas, conferências manuais ou digitação repetida.
 
----
+**Disponível para projetos freelance** · [Conversar por e-mail](mailto:casadigitalrp@gmail.com) · [LinkedIn](https://www.linkedin.com/in/guga-nascimento) · [CasaDigitalRP](https://github.com/casadigitalrp-create/CasaDigitalRP)
 
-## 👨‍💻 Sobre mim
+## Integrações em produção
 
-Desenvolvedor com experiência em **Java, Angular e Progress (Datasul)**, atuando na construção de aplicações e em constante evolução em **JavaScript e desenvolvimento web**.
+Quando um pedido é pago na loja e não aparece no ERP, por onde começar? Eu acompanho o caminho do pedido, da resposta da API ao registro no banco. Em uma migração, encontrei a causa no mapeamento da forma de pagamento. Ajustei a correspondência entre os sistemas e conferi a entrada do primeiro pedido no ERP.
 
-Tenho foco em organização de código, boas práticas e construção de projetos reais.
+| Desafio | Como trabalhei |
+| :--- | :--- |
+| **Migrar uma integração legada para APIs** | Comparei os cadastros dos dois sistemas e simulei as alterações antes de liberar cada rotina. Acompanhei a sincronização de produtos, preços, estoque, pedidos e cancelamentos. |
+| **Evitar que um erro prenda a fila de pedidos** | Implementei intervalos e limites de tentativas. Também ajustei o tratamento de falhas temporárias no envio de notas fiscais para que a operação pudesse ser retomada. |
+| **Limpar imagens duplicadas de um catálogo** | Desenvolvi uma rotina que preserva a foto principal, remove duplicatas e separa imagens parecidas para revisão. O processamento pode continuar do ponto em que parou. |
 
----
+## Gestão de Obras · CasaDigitalRP
 
-## 🚀 Tecnologias
+Desenvolvi um ERP para construtoras e incorporadoras. Ele acompanha o trabalho desde o orçamento até o recebimento dos materiais, as medições de contratos e o controle financeiro por obra.
 
-- Java / Spring Boot  
-- JavaScript  
-- HTML / CSS  
-- Angular / PO-UI  
-- Progress / Datasul  
-- Git e GitHub  
+**Qual fornecedor escolher?** Neste exemplo, a proposta de menor custo chega em 20 dias. A outra chega em 12 e custa R$ 81,17 a mais. O comprador consegue comparar preço, frete, desconto e prazo antes de emitir o pedido.
 
----
+[![Comparativo de duas cotações de materiais, com frete, desconto e prazo de entrega](imagens/comparativo-cotacoes.png)](imagens/comparativo-cotacoes.png)
 
-## 📌 Projeto em destaque
+<details>
+<summary><strong>Ver o painel financeiro e a validação do sistema</strong></summary>
 
-### 🧮 Calculadora JS  
-Aplicação web com manipulação de DOM, eventos e organização de código.
+Uma compra de R$ 2.080,00 com metade já paga deixa R$ 1.040,00 em aberto. O painel mostra orçamento, pedido, documento e pagamento como etapas da mesma despesa. Assim, o gestor consegue acompanhar o saldo sem contar o gasto duas vezes.
 
-🔗 https://github.com/Guga-Nascimento/calculadora-js
+[![Painel com contas a pagar, recebimentos e saldo por obra](imagens/painel-financeiro.png)](imagens/painel-financeiro.png)
 
----
+O sistema separa os dados de cada empresa e controla quem pode aprovar alterações. No ensaio de recuperação, restaurei o backup em um banco separado e conferi as 41 tabelas, os vínculos e os saldos.
 
-## 📊 Status
+**Tecnologias** · TypeScript, React, Fastify, PostgreSQL, Docker e Playwright.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Guga-Nascimento&theme=transparent&bg_color=363636&border_color=FFD700&show_icons=true&icon_color=30A3DC&title_color=FFFFFF&text_color=FFFF00)
+</details>
 
----
+*Versão funcional em ambiente local. As telas usam dados fictícios.*
 
-## 📈 Contribuições
+## Automação e IA aplicada · CasaDigitalRP
 
-[![Alan's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Guga-Nascimento&bg_color=363636&color=fff&line=F0E68C&point=FFFF00&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+**Orçamentos com Gemini e n8n**  
+Montei um fluxo que valida o pedido do site e consulta o catálogo no Google Sheets. Quando encontra a solução, o Gemini prepara uma resposta inicial. Quando o pedido foge do catálogo, o fluxo encaminha o caso para análise humana. Nos testes locais, o fluxo passou por oito cenários de entrada e três verificações de configuração.
 
----
+**Triagem comercial**  
+Desenvolvi uma demonstração em que o visitante recebe um protocolo e a equipe acompanha a solicitação em um painel com filtros e histórico. O n8n classifica o pedido e uma API em Node.js registra o atendimento em SQLite. Os 24 cenários de teste da API passaram em ambiente local.
 
-## 💻 Linguagens mais usadas
+## Experiência técnica
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Guga-Nascimento&bg_color=363636&border_color=FFD700&title_color=FFD700&text_color=FFF)
+Trabalho com APIs, n8n, JavaScript, TypeScript e SQL nas integrações. Também tenho experiência com Java, Spring Boot, Angular, PO-UI e Progress (TOTVS Datasul).
 
----
+## Vamos conversar sobre seu projeto?
 
-## 🛠️ Tecnologias e ferramentas
+Me conte quais sistemas você usa, o que precisa acontecer entre eles e onde o processo trava hoje.
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40"/>
-
----
-
-## 🔗 Conecte-se comigo
-
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guga-nascimento)
-[![Perfil DIO](https://img.shields.io/badge/-Meu%20Perfil%20na%20DIO-DC143C?style=for-the-badge)](https://web.dio.me/users/gustavorp192?tab=skills)
-
----
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FFD700&size=35&center=true&vCenter=true&width=1000&lines=Obrigado+pela+visita!;Volte+sempre...)](https://git.io/typing-svg)
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FFD700&height=100&section=footer"/>
+[**Falar com Gustavo**](mailto:casadigitalrp@gmail.com) · [LinkedIn](https://www.linkedin.com/in/guga-nascimento)
